@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Партия — обжарка кофе</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Unbounded:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="#">Партия</a>
+    <p class="header-meta">
+      <span>Москва, Покровка 12</span>
+      <span class="status" id="status">до 21:00</span>
+    </p>
+  </header>
+
+  <main>
+    <!-- Герой: самое характерное в мире кофейни — свежая обжарка -->
+    <section class="hero">
+      <h1 class="hero-title">
+        <span class="hero-line">Кофе,</span>
+        <span class="hero-line">обжаренный</span>
+        <span class="hero-line">в среду.</span>
+      </h1>
+
+      <div class="hero-aside">
+        <p class="hero-note">
+          Обжариваем маленькими партиями раз в неделю.
+          Всё, что стоит на полке, моложе семи дней.
+        </p>
+        <a class="cta" href="#menu">Смотреть меню</a>
+      </div>
+
+      <!-- Печать как на бумажном стаканчике -->
+      <div class="stamp" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs>
+            <path id="circlePath" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/>
+          </defs>
+          <text>
+            <textPath href="#circlePath">обжарено в среду · партия № 41 · обжарено в среду · партия № 41 ·</textPath>
+          </text>
+        </svg>
+        <span class="stamp-core">П</span>
+      </div>
+    </section>
+
+    <!-- Меню -->
+    <section class="menu" id="menu">
+      <div class="menu-head">
+        <h2>Меню</h2>
+        <div class="filters" role="tablist" aria-label="Категории меню">
+          <button role="tab" aria-selected="true" data-filter="all">Всё</button>
+          <button role="tab" aria-selected="false" data-filter="espresso">Эспрессо</button>
+          <button role="tab" aria-selected="false" data-filter="filter">Фильтр</button>
+          <button role="tab" aria-selected="false" data-filter="bakery">Выпечка</button>
+        </div>
+      </div>
+
+      <ul class="menu-list">
+        <li class="menu-item" data-cat="espresso">
+          <div class="menu-row">
+            <h3>Эспрессо</h3>
+            <span class="dots"></span>
+            <span class="price">180 ₽</span>
+          </div>
+          <p class="menu-note">Бразилия, шоколад и орех</p>
+        </li>
+        <li class="menu-item" data-cat="espresso">
+          <div class="menu-row">
+            <h3>Американо</h3>
+            <span class="dots"></span>
+            <span class="price">220 ₽</span>
+          </div>
+          <p class="menu-note">Мягкий, с карамельной сладостью</p>
+        </li>
+        <li class="menu-item" data-cat="espresso">
+          <div class="menu-row">
+            <h3>Капучино</h3>
+            <span class="dots"></span>
+            <span class="price">280 ₽</span>
+          </div>
+          <p class="menu-note">Молоко 3,2%</p>
+        </li>
+        <li class="menu-item" data-cat="espresso">
+          <div class="menu-row">
+            <h3>Флэт уайт</h3>
+            <span class="dots"></span>
+            <span class="price">300 ₽</span>
+          </div>
+          <p class="menu-note">Двойной эспрессо, плотное молоко</p>
+        </li>
+        <li class="menu-item" data-cat="filter">
+          <div class="menu-row">
+            <h3>V60, Эфиопия</h3>
+            <span class="dots"></span>
+            <span class="price">350 ₽</span>
+          </div>
+          <p class="menu-note">Жасмин, персик, чёрный чай</p>
+        </li>
+        <li class="menu-item" data-cat="filter">
+          <div class="menu-row">
+            <h3>Колд брю</h3>
+            <span class="dots"></span>
+            <span class="price">320 ₽</span>
+          </div>
+          <p class="menu-note">Настаивается 18 часов</p>
+        </li>
+        <li class="menu-item" data-cat="bakery">
+          <div class="menu-row">
+            <h3>Круассан</h3>
+            <span class="dots"></span>
+            <span class="price">220 ₽</span>
+          </div>
+          <p class="menu-note">Пекут в соседней пекарне утром</p>
+        </li>
+        <li class="menu-item" data-cat="bakery">
+          <div class="menu-row">
+            <h3>Баскский чизкейк</h3>
+            <span class="dots"></span>
+            <span class="price">320 ₽</span>
+          </div>
+          <p class="menu-note">С солью и карамелью</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Партия недели -->
+    <section class="batch">
+      <h2>Партия недели</h2>
+      <div class="batch-grid">
+        <article class="bean">
+          <h3>Эфиопия, Гуджи</h3>
+          <p class="bean-notes">Жасмин, персик, чёрный чай</p>
+          <p class="bean-roast"><span class="roast-label">Обжарка</span>
+            <span class="roast-bar" role="img" aria-label="Светлая обжарка, 2 из 5"><span style="--fill: 40%"></span></span>
+          </p>
+        </article>
+        <article class="bean">
+          <h3>Колумбия, Уила</h3>
+          <p class="bean-notes">Красное яблоко, какао, мёд</p>
+          <p class="bean-roast"><span class="roast-label">Обжарка</span>
+            <span class="roast-bar" role="img" aria-label="Средняя обжарка, 3 из 5"><span style="--fill: 60%"></span></span>
+          </p>
+        </article>
+        <article class="bean">
+          <h3>Бразилия, Серрадо</h3>
+          <p class="bean-notes">Орех, молочный шоколад</p>
+          <p class="bean-roast"><span class="roast-label">Обжарка</span>
+            <span class="roast-bar" role="img" aria-label="Тёмная обжарка, 4 из 5"><span style="--fill: 80%"></span></span>
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <p class="footer-title">Партия</p>
+      <p>Покровка 12, Москва</p>
+    </div>
+    <div>
+      <p>Пн–Вс: 8:00–21:00</p>
+      <p>+7 900 000-00-00</p>
+    </div>
+    <div>
+      <a href="#">Telegram</a>
+      <a href="#">Instagram</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
